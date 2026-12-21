@@ -1,0 +1,16 @@
+data_type,contents,files,input_bytes,qswift_mode,compared_with,compared_bytes,qswift_bytes,smaller_pct,restore_speed_ratio
+Business data,"JSON, tables, SQL and message files",6,9271980,QSwift Flash,LZ4,1856462,1819505,1.99,1.1
+Business data,"JSON, tables, SQL and message files",6,9271980,QSwift Turbo,Zstandard 3,1047529,834673,20.32,1.5
+Business data,"JSON, tables, SQL and message files",6,9271980,QSwift Maximus,Zstandard 19,707457,662308,6.38,1.1
+Game assets,"textures, meshes and models",6,3347219,QSwift Flash,LZ4,1434270,1290083,10.05,2.2
+Game assets,"textures, meshes and models",6,3347219,QSwift Turbo,Zstandard 3,852968,705534,17.28,1.1
+Game assets,"textures, meshes and models",6,3347219,QSwift Maximus,Zstandard 19,629479,532091,15.47,1.3
+Financial records,"trade and rate files, CSV and JSON lines",8,11238309,QSwift Flash,LZ4,3164185,2647197,16.34,4.3
+Financial records,"trade and rate files, CSV and JSON lines",8,11238309,QSwift Turbo,Zstandard 3,1822431,1541698,15.4,1.3
+Financial records,"trade and rate files, CSV and JSON lines",8,11238309,QSwift Maximus,Zstandard 19,1246286,1208570,3.03,1.1
+Medical images,raw MR and X-ray data,2,18444804,QSwift Flash,LZ4,13831132,13680051,1.09,2.0
+Medical images,raw MR and X-ray data,2,18444804,QSwift Turbo,Zstandard 3,9632734,8124868,15.65,1.9
+Medical images,raw MR and X-ray data,2,18444804,QSwift Maximus,Zstandard 19,8236967,7391534,10.26,2.0
+Programs,WebAssembly and ARM64 programs,4,2707864,QSwift Flash,LZ4,1561248,1474399,5.56,2.9
+Programs,WebAssembly and ARM64 programs,4,2707864,QSwift Turbo,Zstandard 3,1118265,977874,12.55,1.4
+Programs,WebAssembly and ARM64 programs,4,2707864,QSwift Maximus,Zstandard 19,941975,877495,6.85,1.7

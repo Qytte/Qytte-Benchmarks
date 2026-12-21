@@ -1,0 +1,762 @@
+{
+ "measured": "2026-12-20",
+ "host": "Intel(R) Xeon(R) Processor @ 2.30GHz, 8 logical CPUs, Linux x86-64",
+ "standalone": {
+  "suites": [
+   {
+    "id": "reference",
+    "name": "30 mixed web and application files",
+    "files": 30,
+    "inputBytes": 4931340,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 2201356,
+      "qswiftBytes": 2044913,
+      "smallerPct": 7.11,
+      "decodeRatio": 2.82,
+      "qswiftDecodeMBps": 13537.9,
+      "rivalDecodeMBps": 4793.4,
+      "filesSmaller": 25,
+      "filesEqual": 0
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 1465512,
+      "qswiftBytes": 1205541,
+      "smallerPct": 17.74,
+      "decodeRatio": 1.27,
+      "qswiftDecodeMBps": 1498.7,
+      "rivalDecodeMBps": 1180.4,
+      "filesSmaller": 25,
+      "filesEqual": 6
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 1171731,
+      "qswiftBytes": 1060091,
+      "smallerPct": 9.53,
+      "decodeRatio": 1.57,
+      "qswiftDecodeMBps": 1489.9,
+      "rivalDecodeMBps": 948.5,
+      "filesSmaller": 9,
+      "filesEqual": 22
+     }
+    ]
+   },
+   {
+    "id": "silesia",
+    "name": "Silesia corpus, 12 files",
+    "files": 12,
+    "inputBytes": 211938580,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 100880147,
+      "qswiftBytes": 90279176,
+      "smallerPct": 10.51,
+      "decodeRatio": 1.67,
+      "qswiftDecodeMBps": 4515.7,
+      "rivalDecodeMBps": 2708.0,
+      "filesSmaller": 12,
+      "filesEqual": 0
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 66137723,
+      "qswiftBytes": 57420956,
+      "smallerPct": 13.18,
+      "decodeRatio": 1.4,
+      "qswiftDecodeMBps": 1457.0,
+      "rivalDecodeMBps": 1038.8,
+      "filesSmaller": 12,
+      "filesEqual": 0
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 52891946,
+      "qswiftBytes": 51633740,
+      "smallerPct": 2.38,
+      "decodeRatio": 1.42,
+      "qswiftDecodeMBps": 1295.3,
+      "rivalDecodeMBps": 911.0,
+      "filesSmaller": 5,
+      "filesEqual": 7
+     }
+    ]
+   },
+   {
+    "id": "clickbench-blocks",
+    "name": "ClickBench table, 100 MB in 16 MiB parts",
+    "files": 6,
+    "inputBytes": 100000071,
+    "rows": [
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 10856772,
+      "qswiftBytes": 9292939,
+      "smallerPct": 14.4,
+      "decodeRatio": 1.49,
+      "qswiftDecodeMBps": 3751.5,
+      "rivalDecodeMBps": 2523.1,
+      "filesSmaller": 6,
+      "filesEqual": 0
+     }
+    ]
+   }
+  ],
+  "groups": [
+   {
+    "id": "business",
+    "name": "Business data",
+    "what": "JSON, tables, SQL and message files",
+    "files": 6,
+    "inputBytes": 9271980,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 1856462,
+      "qswiftBytes": 1819505,
+      "smallerPct": 1.99,
+      "files": 6,
+      "filesSmaller": 3,
+      "decodeRatio": 1.09
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 1047529,
+      "qswiftBytes": 834673,
+      "smallerPct": 20.32,
+      "files": 6,
+      "filesSmaller": 6,
+      "decodeRatio": 1.47
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 707457,
+      "qswiftBytes": 662308,
+      "smallerPct": 6.38,
+      "files": 6,
+      "filesSmaller": 3,
+      "decodeRatio": 1.15
+     }
+    ]
+   },
+   {
+    "id": "game",
+    "name": "Game assets",
+    "what": "textures, meshes and models",
+    "files": 6,
+    "inputBytes": 3347219,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 1434270,
+      "qswiftBytes": 1290083,
+      "smallerPct": 10.05,
+      "files": 6,
+      "filesSmaller": 5,
+      "decodeRatio": 2.16
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 852968,
+      "qswiftBytes": 705534,
+      "smallerPct": 17.28,
+      "files": 6,
+      "filesSmaller": 6,
+      "decodeRatio": 1.06
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 629479,
+      "qswiftBytes": 532091,
+      "smallerPct": 15.47,
+      "files": 6,
+      "filesSmaller": 5,
+      "decodeRatio": 1.27
+     }
+    ]
+   },
+   {
+    "id": "financial",
+    "name": "Financial records",
+    "what": "trade and rate files, CSV and JSON lines",
+    "files": 8,
+    "inputBytes": 11238309,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 3164185,
+      "qswiftBytes": 2647197,
+      "smallerPct": 16.34,
+      "files": 8,
+      "filesSmaller": 7,
+      "decodeRatio": 4.28
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 1822431,
+      "qswiftBytes": 1541698,
+      "smallerPct": 15.4,
+      "files": 8,
+      "filesSmaller": 7,
+      "decodeRatio": 1.3
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 1246286,
+      "qswiftBytes": 1208570,
+      "smallerPct": 3.03,
+      "files": 8,
+      "filesSmaller": 5,
+      "decodeRatio": 1.09
+     }
+    ]
+   },
+   {
+    "id": "medical",
+    "name": "Medical images",
+    "what": "raw MR and X-ray data",
+    "files": 2,
+    "inputBytes": 18444804,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 13831132,
+      "qswiftBytes": 13680051,
+      "smallerPct": 1.09,
+      "files": 2,
+      "filesSmaller": 2,
+      "decodeRatio": 2.03
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 9632734,
+      "qswiftBytes": 8124868,
+      "smallerPct": 15.65,
+      "files": 2,
+      "filesSmaller": 2,
+      "decodeRatio": 1.94
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 8236967,
+      "qswiftBytes": 7391534,
+      "smallerPct": 10.26,
+      "files": 2,
+      "filesSmaller": 2,
+      "decodeRatio": 1.97
+     }
+    ]
+   },
+   {
+    "id": "binary",
+    "name": "Programs",
+    "what": "WebAssembly and ARM64 programs",
+    "files": 4,
+    "inputBytes": 2707864,
+    "rows": [
+     {
+      "mode": "QSwift Flash",
+      "rival": "LZ4",
+      "rivalBytes": 1561248,
+      "qswiftBytes": 1474399,
+      "smallerPct": 5.56,
+      "files": 4,
+      "filesSmaller": 3,
+      "decodeRatio": 2.92
+     },
+     {
+      "mode": "QSwift Turbo",
+      "rival": "Zstandard 3",
+      "rivalBytes": 1118265,
+      "qswiftBytes": 977874,
+      "smallerPct": 12.55,
+      "files": 4,
+      "filesSmaller": 4,
+      "decodeRatio": 1.37
+     },
+     {
+      "mode": "QSwift Maximus",
+      "rival": "Zstandard 19",
+      "rivalBytes": 941975,
+      "qswiftBytes": 877495,
+      "smallerPct": 6.85,
+      "files": 4,
+      "filesSmaller": 4,
+      "decodeRatio": 1.68
+     }
+    ]
+   }
+  ],
+  "standouts": [
+   {
+    "file": "tables.json",
+    "group": "Business data",
+    "mode": "QSwift Turbo",
+    "rival": "Zstandard 3",
+    "rivalBytes": 133157,
+    "qswiftBytes": 31946,
+    "smallerPct": 76.0
+   },
+   {
+    "file": "tables.json",
+    "group": "Business data",
+    "mode": "QSwift Maximus",
+    "rival": "Zstandard 19",
+    "rivalBytes": 64480,
+    "qswiftBytes": 23110,
+    "smallerPct": 64.2
+   },
+   {
+    "file": "sample.json",
+    "group": "Business data",
+    "mode": "QSwift Turbo",
+    "rival": "Zstandard 3",
+    "rivalBytes": 6068,
+    "qswiftBytes": 2391,
+    "smallerPct": 60.6
+   },
+   {
+    "file": "KhronosGroup-ldr-l-01-3.dds",
+    "group": "Game assets",
+    "mode": "QSwift Maximus",
+    "rival": "Zstandard 19",
+    "rivalBytes": 15407,
+    "qswiftBytes": 8557,
+    "smallerPct": 44.5
+   },
+   {
+    "file": "KhronosGroup-ldr-l-01-3.dds",
+    "group": "Game assets",
+    "mode": "QSwift Turbo",
+    "rival": "Zstandard 3",
+    "rivalBytes": 18788,
+    "qswiftBytes": 13108,
+    "smallerPct": 30.2
+   },
+   {
+    "file": "sample.csv",
+    "group": "Business data",
+    "mode": "QSwift Turbo",
+    "rival": "Zstandard 3",
+    "rivalBytes": 30088,
+    "qswiftBytes": 23525,
+    "smallerPct": 21.8
+   },
+   {
+    "file": "assimp-2CylinderEngine.glb",
+    "group": "Game assets",
+    "mode": "QSwift Turbo",
+    "rival": "Zstandard 3",
+    "rivalBytes": 578073,
+    "qswiftBytes": 462273,
+    "smallerPct": 20.0
+   }
+  ]
+ },
+ "batches": [
+  {
+   "id": "adtech",
+   "name": "Advertising bid events",
+   "files": 100,
+   "trainingFiles": 80,
+   "inputBytes": 182286,
+   "averageFileBytes": 1823,
+   "rows": [
+    {
+     "label": "QSwift Maximus",
+     "qswift": true,
+     "ordinaryBytes": 44132,
+     "withProfileBytes": 17097,
+     "profileBytes": 4166,
+     "netBytes": 21263,
+     "perFileSavingPct": 61.26,
+     "netSavingPct": 51.82,
+     "netReductionPct": 88.34
+    },
+    {
+     "label": "QSwift Turbo",
+     "qswift": true,
+     "ordinaryBytes": 44415,
+     "withProfileBytes": 20272,
+     "profileBytes": 4153,
+     "netBytes": 24425,
+     "perFileSavingPct": 54.36,
+     "netSavingPct": 45.01,
+     "netReductionPct": 86.6
+    },
+    {
+     "label": "QSwift Flash",
+     "qswift": true,
+     "ordinaryBytes": 59999,
+     "withProfileBytes": 36473,
+     "profileBytes": 4153,
+     "netBytes": 40626,
+     "perFileSavingPct": 39.21,
+     "netSavingPct": 32.29,
+     "netReductionPct": 77.71
+    },
+    {
+     "label": "Zstandard 3",
+     "qswift": false,
+     "ordinaryBytes": 44415,
+     "withProfileBytes": 20272,
+     "profileBytes": 4153,
+     "netBytes": 24425,
+     "perFileSavingPct": 54.36,
+     "netSavingPct": 45.01,
+     "netReductionPct": 86.6
+    },
+    {
+     "label": "Zstandard 19",
+     "qswift": false,
+     "ordinaryBytes": 44132,
+     "withProfileBytes": 18139,
+     "profileBytes": 4153,
+     "netBytes": 22292,
+     "perFileSavingPct": 58.9,
+     "netSavingPct": 49.49,
+     "netReductionPct": 87.77
+    },
+    {
+     "label": "Brotli 5",
+     "qswift": false,
+     "ordinaryBytes": 39711,
+     "withProfileBytes": 27210,
+     "profileBytes": 4153,
+     "netBytes": 31363,
+     "perFileSavingPct": 31.48,
+     "netSavingPct": 21.02,
+     "netReductionPct": 82.79
+    },
+    {
+     "label": "Brotli 11",
+     "qswift": false,
+     "ordinaryBytes": 37490,
+     "withProfileBytes": 27078,
+     "profileBytes": 4153,
+     "netBytes": 31231,
+     "perFileSavingPct": 27.77,
+     "netSavingPct": 16.7,
+     "netReductionPct": 82.87
+    },
+    {
+     "label": "zlib 6",
+     "qswift": false,
+     "ordinaryBytes": 43002,
+     "withProfileBytes": 18462,
+     "profileBytes": 4153,
+     "netBytes": 22615,
+     "perFileSavingPct": 57.07,
+     "netSavingPct": 47.41,
+     "netReductionPct": 87.59
+    },
+    {
+     "label": "gzip 6",
+     "qswift": false,
+     "ordinaryBytes": 44202,
+     "withProfileBytes": 31012,
+     "profileBytes": 4153,
+     "netBytes": 35165,
+     "perFileSavingPct": 29.84,
+     "netSavingPct": 20.44,
+     "netReductionPct": 80.71
+    },
+    {
+     "label": "LZ4",
+     "qswift": false,
+     "ordinaryBytes": 61599,
+     "withProfileBytes": 38073,
+     "profileBytes": 4153,
+     "netBytes": 42226,
+     "perFileSavingPct": 38.19,
+     "netSavingPct": 31.45,
+     "netReductionPct": 76.84
+    },
+    {
+     "label": "Snappy",
+     "qswift": false,
+     "ordinaryBytes": 62881,
+     "withProfileBytes": 38169,
+     "profileBytes": 4153,
+     "netBytes": 42322,
+     "perFileSavingPct": 39.3,
+     "netSavingPct": 32.7,
+     "netReductionPct": 76.78
+    }
+   ]
+  },
+  {
+   "id": "cloud-events",
+   "name": "Cloud service events",
+   "files": 100,
+   "trainingFiles": 80,
+   "inputBytes": 469116,
+   "averageFileBytes": 4691,
+   "rows": [
+    {
+     "label": "QSwift Maximus",
+     "qswift": true,
+     "ordinaryBytes": 135628,
+     "withProfileBytes": 48569,
+     "profileBytes": 6235,
+     "netBytes": 54804,
+     "perFileSavingPct": 64.19,
+     "netSavingPct": 59.59,
+     "netReductionPct": 88.32
+    },
+    {
+     "label": "QSwift Turbo",
+     "qswift": true,
+     "ordinaryBytes": 143081,
+     "withProfileBytes": 61565,
+     "profileBytes": 6235,
+     "netBytes": 67800,
+     "perFileSavingPct": 56.97,
+     "netSavingPct": 52.61,
+     "netReductionPct": 85.55
+    },
+    {
+     "label": "QSwift Flash",
+     "qswift": true,
+     "ordinaryBytes": 206064,
+     "withProfileBytes": 127786,
+     "profileBytes": 6633,
+     "netBytes": 134419,
+     "perFileSavingPct": 37.99,
+     "netSavingPct": 34.77,
+     "netReductionPct": 71.35
+    },
+    {
+     "label": "Zstandard 3",
+     "qswift": false,
+     "ordinaryBytes": 143081,
+     "withProfileBytes": 69413,
+     "profileBytes": 6633,
+     "netBytes": 76046,
+     "perFileSavingPct": 51.49,
+     "netSavingPct": 46.85,
+     "netReductionPct": 83.79
+    },
+    {
+     "label": "Zstandard 19",
+     "qswift": false,
+     "ordinaryBytes": 135819,
+     "withProfileBytes": 56575,
+     "profileBytes": 6633,
+     "netBytes": 63208,
+     "perFileSavingPct": 58.35,
+     "netSavingPct": 53.46,
+     "netReductionPct": 86.53
+    },
+    {
+     "label": "Brotli 5",
+     "qswift": false,
+     "ordinaryBytes": 126459,
+     "withProfileBytes": 86935,
+     "profileBytes": 6633,
+     "netBytes": 93568,
+     "perFileSavingPct": 31.25,
+     "netSavingPct": 26.01,
+     "netReductionPct": 80.05
+    },
+    {
+     "label": "Brotli 11",
+     "qswift": false,
+     "ordinaryBytes": 111770,
+     "withProfileBytes": 77549,
+     "profileBytes": 6633,
+     "netBytes": 84182,
+     "perFileSavingPct": 30.62,
+     "netSavingPct": 24.68,
+     "netReductionPct": 82.06
+    },
+    {
+     "label": "zlib 6",
+     "qswift": false,
+     "ordinaryBytes": 136953,
+     "withProfileBytes": 69811,
+     "profileBytes": 6633,
+     "netBytes": 76444,
+     "perFileSavingPct": 49.03,
+     "netSavingPct": 44.18,
+     "netReductionPct": 83.7
+    },
+    {
+     "label": "gzip 6",
+     "qswift": false,
+     "ordinaryBytes": 138153,
+     "withProfileBytes": 92335,
+     "profileBytes": 6633,
+     "netBytes": 98968,
+     "perFileSavingPct": 33.16,
+     "netSavingPct": 28.36,
+     "netReductionPct": 78.9
+    },
+    {
+     "label": "LZ4",
+     "qswift": false,
+     "ordinaryBytes": 207564,
+     "withProfileBytes": 129286,
+     "profileBytes": 6633,
+     "netBytes": 135919,
+     "perFileSavingPct": 37.71,
+     "netSavingPct": 34.52,
+     "netReductionPct": 71.03
+    },
+    {
+     "label": "Snappy",
+     "qswift": false,
+     "ordinaryBytes": 203561,
+     "withProfileBytes": 128311,
+     "profileBytes": 6633,
+     "netBytes": 134944,
+     "perFileSavingPct": 36.97,
+     "netSavingPct": 33.71,
+     "netReductionPct": 71.23
+    }
+   ]
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhook messages",
+   "files": 100,
+   "trainingFiles": 80,
+   "inputBytes": 221367,
+   "averageFileBytes": 2214,
+   "rows": [
+    {
+     "label": "QSwift Maximus",
+     "qswift": true,
+     "ordinaryBytes": 43298,
+     "withProfileBytes": 22942,
+     "profileBytes": 4694,
+     "netBytes": 27636,
+     "perFileSavingPct": 47.01,
+     "netSavingPct": 36.17,
+     "netReductionPct": 87.52
+    },
+    {
+     "label": "QSwift Turbo",
+     "qswift": true,
+     "ordinaryBytes": 44200,
+     "withProfileBytes": 28230,
+     "profileBytes": 4683,
+     "netBytes": 32913,
+     "perFileSavingPct": 36.13,
+     "netSavingPct": 25.54,
+     "netReductionPct": 85.13
+    },
+    {
+     "label": "QSwift Flash",
+     "qswift": true,
+     "ordinaryBytes": 60280,
+     "withProfileBytes": 44094,
+     "profileBytes": 4683,
+     "netBytes": 48777,
+     "perFileSavingPct": 26.85,
+     "netSavingPct": 19.08,
+     "netReductionPct": 77.97
+    },
+    {
+     "label": "Zstandard 3",
+     "qswift": false,
+     "ordinaryBytes": 44200,
+     "withProfileBytes": 28230,
+     "profileBytes": 4683,
+     "netBytes": 32913,
+     "perFileSavingPct": 36.13,
+     "netSavingPct": 25.54,
+     "netReductionPct": 85.13
+    },
+    {
+     "label": "Zstandard 19",
+     "qswift": false,
+     "ordinaryBytes": 43319,
+     "withProfileBytes": 24272,
+     "profileBytes": 4683,
+     "netBytes": 28955,
+     "perFileSavingPct": 43.97,
+     "netSavingPct": 33.16,
+     "netReductionPct": 86.92
+    },
+    {
+     "label": "Brotli 5",
+     "qswift": false,
+     "ordinaryBytes": 40128,
+     "withProfileBytes": 32511,
+     "profileBytes": 4683,
+     "netBytes": 37194,
+     "perFileSavingPct": 18.98,
+     "netSavingPct": 7.31,
+     "netReductionPct": 83.2
+    },
+    {
+     "label": "zlib 6",
+     "qswift": false,
+     "ordinaryBytes": 42768,
+     "withProfileBytes": 24945,
+     "profileBytes": 4683,
+     "netBytes": 29628,
+     "perFileSavingPct": 41.67,
+     "netSavingPct": 30.72,
+     "netReductionPct": 86.62
+    },
+    {
+     "label": "gzip 6",
+     "qswift": false,
+     "ordinaryBytes": 43968,
+     "withProfileBytes": 34826,
+     "profileBytes": 4683,
+     "netBytes": 39509,
+     "perFileSavingPct": 20.79,
+     "netSavingPct": 10.14,
+     "netReductionPct": 82.15
+    },
+    {
+     "label": "LZ4",
+     "qswift": false,
+     "ordinaryBytes": 61780,
+     "withProfileBytes": 45594,
+     "profileBytes": 4683,
+     "netBytes": 50277,
+     "perFileSavingPct": 26.2,
+     "netSavingPct": 18.62,
+     "netReductionPct": 77.29
+    },
+    {
+     "label": "Snappy",
+     "qswift": false,
+     "ordinaryBytes": 65326,
+     "withProfileBytes": 45720,
+     "profileBytes": 4683,
+     "netBytes": 50403,
+     "perFileSavingPct": 30.01,
+     "netSavingPct": 22.84,
+     "netReductionPct": 77.23
+    }
+   ]
+  }
+ ]
+}

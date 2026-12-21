@@ -1,0 +1,8 @@
+test_set,files,input_bytes,qswift_mode,compared_with,compared_bytes,qswift_bytes,smaller_pct,restore_speed_ratio
+30 mixed web and application files,30,4931340,QSwift Flash,LZ4,2201356,2044913,7.11,2.8
+30 mixed web and application files,30,4931340,QSwift Turbo,Zstandard 3,1465512,1205541,17.74,1.3
+30 mixed web and application files,30,4931340,QSwift Maximus,Zstandard 19,1171731,1060091,9.53,1.6
+"Silesia corpus, 12 files",12,211938580,QSwift Flash,LZ4,100880147,90279176,10.51,1.7
+"Silesia corpus, 12 files",12,211938580,QSwift Turbo,Zstandard 3,66137723,57420956,13.18,1.4
+"Silesia corpus, 12 files",12,211938580,QSwift Maximus,Zstandard 19,52891946,51633740,2.38,1.4
+"ClickBench table, 100 MB in 16 MiB parts",6,100000071,QSwift Turbo,Zstandard 3,10856772,9292939,14.4,1.5

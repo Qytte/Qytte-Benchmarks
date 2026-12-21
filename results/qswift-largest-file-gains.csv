@@ -1,0 +1,8 @@
+file,data_type,qswift_mode,compared_with,compared_bytes,qswift_bytes,smaller_pct
+tables.json,Business data,QSwift Turbo,Zstandard 3,133157,31946,76.0
+tables.json,Business data,QSwift Maximus,Zstandard 19,64480,23110,64.2
+sample.json,Business data,QSwift Turbo,Zstandard 3,6068,2391,60.6
+KhronosGroup-ldr-l-01-3.dds,Game assets,QSwift Maximus,Zstandard 19,15407,8557,44.5
+KhronosGroup-ldr-l-01-3.dds,Game assets,QSwift Turbo,Zstandard 3,18788,13108,30.2
+sample.csv,Business data,QSwift Turbo,Zstandard 3,30088,23525,21.8
+assimp-2CylinderEngine.glb,Game assets,QSwift Turbo,Zstandard 3,578073,462273,20.0
