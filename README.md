@@ -18,7 +18,7 @@ QSwift is a file compressor with three strengths: **Flash** (compared with LZ4),
 
 ### By data type
 
-**Business data** — JSON, tables, SQL and message files · 6 files, 9.27 MB
+**Business data** - JSON, tables, SQL and message files · 6 files, 9.27 MB
 
 | QSwift mode | Compared with | Their size | QSwift size | Smaller by | Restores faster by |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ QSwift is a file compressor with three strengths: **Flash** (compared with LZ4),
 | QSwift Turbo | Zstandard 3 | 1.05 MB | 834.7 KB | 20.3% | 1.5× |
 | QSwift Maximus | Zstandard 19 | 707.5 KB | 662.3 KB | 6.4% | 1.1× |
 
-**Game assets** — textures, meshes and models · 6 files, 3.35 MB
+**Game assets** - textures, meshes and models · 6 files, 3.35 MB
 
 | QSwift mode | Compared with | Their size | QSwift size | Smaller by | Restores faster by |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ QSwift is a file compressor with three strengths: **Flash** (compared with LZ4),
 | QSwift Turbo | Zstandard 3 | 853.0 KB | 705.5 KB | 17.3% | 1.1× |
 | QSwift Maximus | Zstandard 19 | 629.5 KB | 532.1 KB | 15.5% | 1.3× |
 
-**Financial records** — trade and rate files, CSV and JSON lines · 8 files, 11.24 MB
+**Financial records** - trade and rate files, CSV and JSON lines · 8 files, 11.24 MB
 
 | QSwift mode | Compared with | Their size | QSwift size | Smaller by | Restores faster by |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ QSwift is a file compressor with three strengths: **Flash** (compared with LZ4),
 | QSwift Turbo | Zstandard 3 | 1.82 MB | 1.54 MB | 15.4% | 1.3× |
 | QSwift Maximus | Zstandard 19 | 1.25 MB | 1.21 MB | 3.0% | 1.1× |
 
-**Medical images** — raw MR and X-ray data · 2 files, 18.44 MB
+**Medical images** - raw MR and X-ray data · 2 files, 18.44 MB
 
 | QSwift mode | Compared with | Their size | QSwift size | Smaller by | Restores faster by |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ QSwift is a file compressor with three strengths: **Flash** (compared with LZ4),
 | QSwift Turbo | Zstandard 3 | 9.63 MB | 8.12 MB | 15.7% | 1.9× |
 | QSwift Maximus | Zstandard 19 | 8.24 MB | 7.39 MB | 10.3% | 2.0× |
 
-**Programs** — WebAssembly and ARM64 programs · 4 files, 2.71 MB
+**Programs** - WebAssembly and ARM64 programs · 4 files, 2.71 MB
 
 | QSwift mode | Compared with | Their size | QSwift size | Smaller by | Restores faster by |
 |---|---|---|---|---|---|
@@ -114,7 +114,7 @@ QStream learns what the files of one data type have in common and keeps it in a 
 
 The same profiles on standard compressors. "Batch total" is every stored file plus the shared profile, counted once.
 
-**Advertising bid events** — 100 files of about 1.8 KB, profile learned from 80 separate files
+**Advertising bid events** - 100 files of about 1.8 KB, profile learned from 80 separate files
 
 | Compressor | Normal output | With QStream | Profile (once) | Batch total | Saved |
 |---|---|---|---|---|---|
@@ -127,7 +127,7 @@ The same profiles on standard compressors. "Batch total" is every stored file pl
 | LZ4 | 61.6 KB | 38.1 KB | 4.2 KB | 42.2 KB | 31.4% |
 | Snappy | 62.9 KB | 38.2 KB | 4.2 KB | 42.3 KB | 32.7% |
 
-**Cloud service events** — 100 files of about 4.7 KB, profile learned from 80 separate files
+**Cloud service events** - 100 files of about 4.7 KB, profile learned from 80 separate files
 
 | Compressor | Normal output | With QStream | Profile (once) | Batch total | Saved |
 |---|---|---|---|---|---|
@@ -140,7 +140,7 @@ The same profiles on standard compressors. "Batch total" is every stored file pl
 | LZ4 | 207.6 KB | 129.3 KB | 6.6 KB | 135.9 KB | 34.5% |
 | Snappy | 203.6 KB | 128.3 KB | 6.6 KB | 134.9 KB | 33.7% |
 
-**Webhook messages** — 100 files of about 2.2 KB, profile learned from 80 separate files
+**Webhook messages** - 100 files of about 2.2 KB, profile learned from 80 separate files
 
 | Compressor | Normal output | With QStream | Profile (once) | Batch total | Saved |
 |---|---|---|---|---|---|
